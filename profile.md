@@ -24,8 +24,21 @@ I aim to strengthen my understanding of:
 - Collaborative development in team environments
 - Industry-standard development practices
 
+## Skills & Technologies
+- JavaScript / TypeScript
+- Git & GitHub
+- Web Development
+- Problem Solving
+- Debugging & Testing
+
+## Career Goals
+My goal is to become a skilled full-stack developer and contribute meaningfully to innovative software projects that make a positive impact.
+
 ## Fun Fact
-I enjoy tackling challenging coding problems and love the continuous learning journey that comes with software development!
+I enjoy tackling challenging coding problems and love the continuous learning journey that comes with software development! I believe that every bug is an opportunity to learn something new.
+
+## Contact & Connect
+Feel free to reach out to me on GitHub and let's collaborate on exciting projects!
 
 ---
 *Last updated: February 17, 2026*
